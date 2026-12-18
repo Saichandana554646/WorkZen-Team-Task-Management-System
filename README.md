@@ -218,7 +218,7 @@ Install the following software before running the project:
 ### 1. Clone or Download the Project
 
 ```bash
-git clone <your-repository-url>
+git clone <https://github.com/Saichandana554646/WorkZen-Team-Task-Management-System>
 ```
 
 Alternatively, download and extract the project ZIP file.

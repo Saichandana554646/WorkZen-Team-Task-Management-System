@@ -1,6 +1,8 @@
 # 🚀 WorkZen – Team Task Management System
 
-> A Java-based web application designed to organize team projects, manage tasks, assign responsibilities, and simplify collaboration between administrators and team members.
+A Java-based web application designed to organize team projects, manage tasks, assign responsibilities, and simplify collaboration between administrators and team members.
+
+<img width="1493" height="640" alt="image" src="https://github.com/user-attachments/assets/61840d94-b09d-4c37-82f3-bb97a2135817" />
 
 ---
 

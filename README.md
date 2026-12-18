@@ -15,19 +15,7 @@ WorkZen is developed using **Java, Java Servlets, JSP, JDBC, MySQL, JSTL, HTML5,
 The project is developed as an **Eclipse Dynamic Web Project** and deployed using **Apache Tomcat 9.0**.
 
 ## ✨ Features
-
-- 🔐 User Registration, Login and Logout
-- 👨‍💼 Separate Admin and Member Dashboards
-- 📊 Dashboard with task statistics
-- 📁 Project Creation and Management
-- 📝 Task Creation and Management
-- 👥 Assign Tasks to Team Members
-- 📋 View Assigned Tasks
-- 🔄 Update Task Status
-- 🗑️ Delete Tasks (Admin)
-- 👤 Team Member Directory
-- 🎨 Modern and Responsive User Interface
-- 🖼️ Custom WorkZen SVG Logo
+<img width="1344" height="756" alt="image" src="https://github.com/user-attachments/assets/9b89d4ef-d658-45e6-8cd7-5e65ca2b1d0e" />
 
 ## 👥 User Roles
 

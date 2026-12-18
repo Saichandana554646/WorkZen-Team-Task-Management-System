@@ -85,17 +85,8 @@ Members are responsible for handling tasks assigned by the Admin.
 
 ## 6. 🏗️ Project Architecture
 
-WorkZen follows a layered MVC-style architecture.
+<img width="1344" height="756" alt="image" src="https://github.com/user-attachments/assets/1087beaa-875c-461a-8b1d-0d01086f541c" />
 
-| Layer | Responsibility |
-|---|---|
-| Controller Layer | Handles HTTP requests and application navigation. |
-| Service Layer | Handles application-level business operations. |
-| DAO Layer | Performs database operations using JDBC. |
-| Model Layer | Represents users, projects, and tasks. |
-| Filter Layer | Controls access to protected application pages. |
-| Utility Layer | Provides database connection functionality. |
-| View Layer | Displays dynamic pages using JSP and JSTL. |
 
 ### Application Flow
 

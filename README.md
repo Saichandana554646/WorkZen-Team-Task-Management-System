@@ -404,7 +404,7 @@ Recommended improvements before production deployment:
 
 Project documentation and presentation files can be maintained in the `docs/` folder.
 
-- `WorkZen_Project_Documentation.pdf`
+- `WorkZen Project Documentation (PDF): View Documentation`
 - `WorkZen_Project_Documentation.docx`
 - `WorkZen_Project_Presentation.pptx`
 
@@ -413,13 +413,3 @@ Project documentation and presentation files can be maintained in the `docs/` fo
 WorkZen – Team Task Management System provides an organized platform for managing team projects, assigning tasks, and coordinating employee activities.
 
 The application demonstrates the practical use of Java web development technologies, including Servlets, JSP, JDBC, MySQL, session management, authentication filters, and layered architecture.
-
----
-
-\<p align="center">
-
-**💙 WorkZen – Team Task Management System**
-
-*Organize Projects. Manage Tasks. Work Together.*
-
-\</p>

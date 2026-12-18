@@ -28,18 +28,8 @@ The Admin acts as the team manager and is responsible for organizing projects an
 
 **Admin Functionalities:**
 
-- Admin login.
-- Access the Admin Dashboard.
-- View overall task statistics.
-- Create and manage projects.
-- Create new tasks.
-- Assign tasks to registered team members.
-- Select an existing project or enter a new project name while creating a task.
-- View all tasks.
-- Update task details.
-- Delete tasks.
-- View team member information.
-- Manage team activities.
+<img width="1344" height="756" alt="image" src="https://github.com/user-attachments/assets/ac7d38e8-e908-4e78-b5e7-d05e95bda73a" />
+
 
 ### 🙋 Member / Employee
 
@@ -47,14 +37,8 @@ Members are responsible for handling tasks assigned by the Admin.
 
 **Member Functionalities:**
 
-- Register a new account.
-- Login using registered credentials.
-- Access the Member Dashboard.
-- View assigned tasks.
-- Check task descriptions and priorities.
-- Update task status.
-- View task information.
-- Logout from the application.
+<img width="1344" height="756" alt="image" src="https://github.com/user-attachments/assets/1ee0e707-874d-4079-a7e8-06eb7da43778" />
+
 
 ## 4. 🔄 Application Workflow
 

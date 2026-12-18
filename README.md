@@ -4,7 +4,7 @@
 
 ---
 
-## 📌 About the Project
+## 1. 📌 About the Project
 
 **WorkZen – Team Task Management System** is a web-based application developed to simplify task organization and project management within a team.
 
@@ -14,10 +14,11 @@ WorkZen is developed using **Java, Java Servlets, JSP, JDBC, MySQL, JSTL, HTML5,
 
 The project is developed as an **Eclipse Dynamic Web Project** and deployed using **Apache Tomcat 9.0**.
 
-## ✨ Features
+## 2. ✨ Features
+
 <img width="1344" height="756" alt="image" src="https://github.com/user-attachments/assets/9b89d4ef-d658-45e6-8cd7-5e65ca2b1d0e" />
 
-## 👥 User Roles
+## 3. 👥 User Roles
 
 ### 🛠️ Admin
 
@@ -53,7 +54,7 @@ Members are responsible for handling tasks assigned by the Admin.
 - View task information.
 - Logout from the application.
 
-## 🔄 Application Workflow
+## 4. 🔄 Application Workflow
 
 1. **Admin Login:** The administrator logs into the application.
 2. **Create Project:** The administrator creates a project.
@@ -64,35 +65,35 @@ Members are responsible for handling tasks assigned by the Admin.
 7. **Update Status:** Members update the status of their assigned tasks.
 8. **Task Management:** The administrator manages and organizes team tasks.
 
-## 🛠️ Technology Stack
+## 5. 🛠️ Technology Stack
 
-| Technology              | Purpose                       |
-| ----------------------- | ----------------------------- |
-| Java 21                 | Backend development           |
-| Java Servlets           | Request handling              |
-| JSP                     | Dynamic web pages             |
-| JDBC                    | Database connectivity         |
-| MySQL 8.x               | Database management           |
-| JSTL 1.2                | JSP standard tag library      |
-| HTML5                   | Frontend structure            |
-| CSS3                    | Styling and responsive design |
-| Apache Tomcat 9         | Web application server        |
-| Eclipse IDE             | Development environment       |
-| MySQL Connector/J 9.6.0 | MySQL database driver         |
+| Technology | Purpose |
+|---|---|
+| Java 21 | Backend development |
+| Java Servlets | Request handling |
+| JSP | Dynamic web pages |
+| JDBC | Database connectivity |
+| MySQL 8.x | Database management |
+| JSTL 1.2 | JSP standard tag library |
+| HTML5 | Frontend structure |
+| CSS3 | Styling and responsive design |
+| Apache Tomcat 9 | Web application server |
+| Eclipse IDE | Development environment |
+| MySQL Connector/J 9.6.0 | MySQL database driver |
 
-## 🏗️ Project Architecture
+## 6. 🏗️ Project Architecture
 
 WorkZen follows a layered MVC-style architecture.
 
-| Layer            | Responsibility                                    |
-| ---------------- | ------------------------------------------------- |
+| Layer | Responsibility |
+|---|---|
 | Controller Layer | Handles HTTP requests and application navigation. |
-| Service Layer    | Handles application-level business operations.    |
-| DAO Layer        | Performs database operations using JDBC.          |
-| Model Layer      | Represents users, projects, and tasks.            |
-| Filter Layer     | Controls access to protected application pages.   |
-| Utility Layer    | Provides database connection functionality.       |
-| View Layer       | Displays dynamic pages using JSP and JSTL.        |
+| Service Layer | Handles application-level business operations. |
+| DAO Layer | Performs database operations using JDBC. |
+| Model Layer | Represents users, projects, and tasks. |
+| Filter Layer | Controls access to protected application pages. |
+| Utility Layer | Provides database connection functionality. |
+| View Layer | Displays dynamic pages using JSP and JSTL. |
 
 ### Application Flow
 
@@ -124,7 +125,7 @@ WorkZen follows a layered MVC-style architecture.
               USER INTERFACE
 ```
 
-## 📂 Project Structure
+## 7. 📂 Project Structure
 
 ```text
 WorkZen-Team-Task-Management-System/
@@ -188,7 +189,7 @@ WorkZen-Team-Task-Management-System/
 └── README.md
 ```
 
-## 🗄️ Database
+## 8. 🗄️ Database
 
 **Database Name:** `workzen_db`
 
@@ -196,27 +197,27 @@ WorkZen uses MySQL to store user accounts, project information, and task details
 
 ### Database Tables
 
-| Table      | Description                                               |
-| ---------- | --------------------------------------------------------- |
-| `users`    | Stores administrator and team member details.             |
-| `projects` | Stores project information and ownership details.         |
-| `tasks`    | Stores task details, assignments, priorities, and status. |
+| Table | Description |
+|---|---|
+| `users` | Stores administrator and team member details. |
+| `projects` | Stores project information and ownership details. |
+| `tasks` | Stores task details, assignments, priorities, and status. |
 
 ### Task Status
 
-| Status        | Description                      |
-| ------------- | -------------------------------- |
-| `TODO`        | Task has not been started.       |
+| Status | Description |
+|---|---|
+| `TODO` | Task has not been started. |
 | `IN_PROGRESS` | Task is currently being handled. |
-| `DONE`        | Task has been completed.         |
+| `DONE` | Task has been completed. |
 
 ### Task Priority
 
-| Priority | Description     |
-| -------- | --------------- |
-| `LOW`    | Low priority    |
+| Priority | Description |
+|---|---|
+| `LOW` | Low priority |
 | `MEDIUM` | Normal priority |
-| `HIGH`   | High priority   |
+| `HIGH` | High priority |
 
 ### SQL Files
 
@@ -225,7 +226,7 @@ WorkZen uses MySQL to store user accounts, project information, and task details
 
 > **Note:** `workzen_extra.sql` drops and recreates WorkZen tables. Use it only when setting up a fresh development database where existing data can be deleted.
 
-## ⚙️ Requirements
+## 9. ⚙️ Requirements
 
 Install the following software before running the project:
 
@@ -235,7 +236,7 @@ Install the following software before running the project:
 - MySQL Server 8.x
 - MySQL Workbench
 
-## 🚀 Installation and Setup
+## 10. 🚀 Installation and Setup
 
 ### 1. Clone or Download the Project
 
@@ -325,30 +326,30 @@ http://localhost:8080/WorkZen-Team-Task-Assignment-System/
 
 If your Eclipse context root is different, use the configured context root.
 
-## 🔑 Default Admin Credentials
+## 11. 🔑 Default Admin Credentials
 
-| Field    | Value               |
-| -------- | ------------------- |
-| Email    | `admin@workzen.com` |
-| Password | `Admin@123`         |
-| Role     | `ADMIN`             |
+| Field | Value |
+|---|---|
+| Email | `admin@workzen.com` |
+| Password | `Admin@123` |
+| Role | `ADMIN` |
 
 > ⚠️ These are demo credentials for local development and project evaluation. Change them before public deployment.
 
-## 🌐 Application Routes
+## 12. 🌐 Application Routes
 
-| Route                | Functionality       |
-| -------------------- | ------------------- |
-| `/login`             | User login          |
-| `/register`          | Member registration |
-| `/logout`            | User logout         |
-| `/workzen/dashboard` | Dashboard           |
-| `/workzen/tasks`     | Task management     |
-| `/workzen/task-form` | Task creation       |
-| `/workzen/projects`  | Project management  |
-| `/workzen/team`      | Team directory      |
+| Route | Functionality |
+|---|---|
+| `/login` | User login |
+| `/register` | Member registration |
+| `/logout` | User logout |
+| `/workzen/dashboard` | Dashboard |
+| `/workzen/tasks` | Task management |
+| `/workzen/task-form` | Task creation |
+| `/workzen/projects` | Project management |
+| `/workzen/team` | Team directory |
 
-## 🎨 UI Highlights
+## 13. 🎨 UI Highlights
 
 - Modern gradient-based interface.
 - Larger Inter-style typography.
@@ -358,7 +359,7 @@ If your Eclipse context root is different, use the configured context root.
 - Updated task creation form.
 - Support for selecting an existing project or entering a new project name.
 
-## 🔒 Security Considerations
+## 14. 🔒 Security Considerations
 
 This project is intended for academic and demonstration purposes.
 
@@ -373,23 +374,7 @@ Recommended improvements before production deployment:
 
 **Never upload real database passwords or sensitive credentials to a public GitHub repository.**
 
-## 🧪 Testing Checklist
-
-- [ ] Database creation.
-- [ ] Application deployment on Tomcat.
-- [ ] Admin login.
-- [ ] Member registration.
-- [ ] Member login.
-- [ ] Project creation.
-- [ ] Task creation.
-- [ ] Task assignment.
-- [ ] Member task viewing.
-- [ ] Task status updates.
-- [ ] Admin task deletion.
-- [ ] Dashboard display.
-- [ ] Logout functionality.
-
-## 🔮 Future Enhancements
+## 15. 🔮 Future Enhancements
 
 - Email notifications for newly assigned tasks.
 - Task deadline reminders.
@@ -400,15 +385,15 @@ Recommended improvements before production deployment:
 - Activity history and audit logs.
 - Enhanced role and permission management.
 
-## 📚 Documentation
+## 16. 📚 Documentation
 
 Project documentation and presentation files can be maintained in the `docs/` folder.
 
 - [WorkZen_Project_Documentation.pdf](https://drive.google.com/file/d/1wdugEGUimmpWOYTlw4WRDJq2Lu2DWlSJ/view?usp=sharing)
-- `WorkZen_Project_Documentation.docx`
-- `WorkZen_Project_Presentation.pptx`
+- [WorkZen_Project_Documentation.docx](https://docs.google.com/document/d/1g8dfLFeDEfNTwi8ujzGzJfVq39rT8Kcm/edit?usp=sharing&ouid=111061495740602677416&rtpof=true&sd=true)
+- [WorkZen_Project_Presentation.pptx](https://docs.google.com/presentation/d/1vgj1fDD52141ff2PMWJNw_P2g_qE8lJe/edit?usp=sharing&ouid=111061495740602677416&rtpof=true&sd=true)
 
-## 🎯 Conclusion
+## 17. 🎯 Conclusion
 
 WorkZen – Team Task Management System provides an organized platform for managing team projects, assigning tasks, and coordinating employee activities.
 

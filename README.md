@@ -366,8 +366,8 @@ Recommended improvements before production deployment:
 
 Project documentation and presentation files can be maintained in the `docs/` folder.
 
-- [WorkZen_Project_Documentation.pdf](https://drive.google.com/file/d/1wdugEGUimmpWOYTlw4WRDJq2Lu2DWlSJ/view?usp=sharing)
-- [WorkZen_Project_Documentation.docx](https://docs.google.com/document/d/1g8dfLFeDEfNTwi8ujzGzJfVq39rT8Kcm/edit?usp=sharing&ouid=111061495740602677416&rtpof=true&sd=true)
+- [WorkZen_Project_Presentation.pdf](https://drive.google.com/file/d/1DORseqxDV-bsoygdoLCyalX8_1JfkxdJ/view?usp=sharing)
+- [WorkZen_Project_Documentation.doc](https://docs.google.com/document/d/1DsVmULYejiY4wfluOyiJMaJd1o-c213H/edit?usp=sharing&ouid=111061495740602677416&rtpof=true&sd=true)
 - [WorkZen_Project_Presentation.pptx](https://docs.google.com/presentation/d/1vgj1fDD52141ff2PMWJNw_P2g_qE8lJe/edit?usp=sharing&ouid=111061495740602677416&rtpof=true&sd=true)
 
 ## 17. 🎯 Conclusion

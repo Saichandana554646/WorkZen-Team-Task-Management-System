@@ -375,3 +375,13 @@ Project documentation and presentation files can be maintained in the `docs/` fo
 WorkZen – Team Task Management System provides an organized platform for managing team projects, assigning tasks, and coordinating employee activities.
 
 The application demonstrates the practical use of Java web development technologies, including Servlets, JSP, JDBC, MySQL, session management, authentication filters, and layered architecture.
+
+## **Presented By**
+Sai Chandana Atiketi
+
+B.Tech in Computer Science and Engineering
+
+- GitHub: [Saichandana554646](https://github.com/Saichandana554646)
+- LinkedIn: [Sai Chandana Atiketi](https://www.linkedin.com/in/sai-chandana-atiketi-687735294/)
+
+*Developed as an Advanced Java and MySQL database connectivity project to demonstrate practical application development and database integration.*

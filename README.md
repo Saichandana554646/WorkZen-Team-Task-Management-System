@@ -3,6 +3,7 @@
 A Java-based web application designed to organize team projects, manage tasks, assign responsibilities, and simplify collaboration between administrators and team members.
 
 <img width="1493" height="544" alt="i" src="https://github.com/user-attachments/assets/ed603946-7244-4259-a5cd-2c594b7e2b10" />
+
 ---
 
 ## 1. 📌 About the Project

@@ -6,6 +6,29 @@ A Java-based web application designed to organize team projects, manage tasks, a
 
 ---
 
+## 📑 Table of Contents
+
+1. [About the Project](#1--about-the-project)
+2. [Features](#2--features)
+3. [User Roles](#3--user-roles)
+4. [Application Workflow](#4--application-workflow)
+5. [Technology Stack](#5--technology-stack)
+6. [Project Architecture](#6--project-architecture)
+7. [Project Structure](#7--project-structure)
+8. [Database](#8--database)
+9. [Requirements](#9--requirements)
+10. [Installation and Setup](#10--installation-and-setup)
+11. [Default Admin Credentials](#11--default-admin-credentials)
+12. [Application Routes](#12--application-routes)
+13. [UI Highlights](#13--ui-highlights)
+14. [Security Considerations](#14--security-considerations)
+15. [Future Enhancements](#15--future-enhancements)
+16. [Documentation](#16--documentation)
+17. [Conclusion](#17--conclusion)
+18. [Presented By](#presented-by)
+
+---
+
 ## 1. 📌 About the Project
 
 **WorkZen – Team Task Management System** is a web-based application developed to simplify task organization and project management within a team.
@@ -30,7 +53,6 @@ The Admin acts as the team manager and is responsible for organizing projects an
 
 <img width="1344" height="756" alt="image" src="https://github.com/user-attachments/assets/ac7d38e8-e908-4e78-b5e7-d05e95bda73a" />
 
-
 ### 🙋 Member / Employee
 
 Members are responsible for handling tasks assigned by the Admin.
@@ -38,7 +60,6 @@ Members are responsible for handling tasks assigned by the Admin.
 **Member Functionalities:**
 
 <img width="1344" height="756" alt="image" src="https://github.com/user-attachments/assets/1ee0e707-874d-4079-a7e8-06eb7da43778" />
-
 
 ## 4. 🔄 Application Workflow
 
@@ -71,14 +92,13 @@ Members are responsible for handling tasks assigned by the Admin.
 
 <img width="1344" height="756" alt="image" src="https://github.com/user-attachments/assets/1087beaa-875c-461a-8b1d-0d01086f541c" />
 
-
 ### Application Flow
 
 ```text
              USER / WEB BROWSER
                      |
                      v
-            AUTHENTICATION FILTER
+           AUTHENTICATION FILTER
                      |
                      v
               CONTROLLER LAYER
@@ -93,7 +113,7 @@ Members are responsible for handling tasks assigned by the Admin.
               JDBC CONNECTION
                      |
                      v
-               MYSQL DATABASE
+              MYSQL DATABASE
                      |
                      v
                  JSP VIEWS
@@ -218,7 +238,7 @@ Install the following software before running the project:
 ### 1. Clone or Download the Project
 
 ```bash
-git clone <https://github.com/Saichandana554646/WorkZen-Team-Task-Management-System>
+git clone https://github.com/Saichandana554646/WorkZen-Team-Task-Management-System.git
 ```
 
 Alternatively, download and extract the project ZIP file.
@@ -366,7 +386,7 @@ Recommended improvements before production deployment:
 
 Project documentation and presentation files can be maintained in the `docs/` folder.
 
-- [WorkZen_Project_Presentation.pdf](https://drive.google.com/file/d/1DORseqxDV-bsoygdoLCyalX8_1JfkxdJ/view?usp=sharing)
+- [WorkZen_Project_Documentation.pdf](https://drive.google.com/file/d/1DORseqxDV-bsoygdoLCyalX8_1JfkxdJ/view?usp=sharing)
 - [WorkZen_Project_Documentation.doc](https://docs.google.com/document/d/1DsVmULYejiY4wfluOyiJMaJd1o-c213H/edit?usp=sharing&ouid=111061495740602677416&rtpof=true&sd=true)
 - [WorkZen_Project_Presentation.pptx](https://docs.google.com/presentation/d/1vgj1fDD52141ff2PMWJNw_P2g_qE8lJe/edit?usp=sharing&ouid=111061495740602677416&rtpof=true&sd=true)
 
@@ -377,6 +397,7 @@ WorkZen – Team Task Management System provides an organized platform for manag
 The application demonstrates the practical use of Java web development technologies, including Servlets, JSP, JDBC, MySQL, session management, authentication filters, and layered architecture.
 
 ## **Presented By**
+
 Sai Chandana Atiketi
 
 B.Tech in Computer Science and Engineering
